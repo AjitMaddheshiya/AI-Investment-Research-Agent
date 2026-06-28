@@ -2,6 +2,11 @@
 
 Capitalline Invest is a premium AI-powered Investment Research Agent that automates equity analysis. It takes a company name (or ticker) as input, conducts structured research using real-time APIs, compares the company with competitors, and uses a multi-node LLM reasoning agent to issue an **INVEST** or **PASS** recommendation complete with scoring breakdowns, rationale, and interactive visual charts.
 
+### 🌐 Live Deployment
+The application is live-deployed and accessible at:
+* **Vercel URL**: [https://ai-investment-research-agent-self.vercel.app/](https://ai-investment-research-agent-self.vercel.app/)
+* **API Key Setup**: When opening the live URL, click the settings gear icon in the top right to configure your provider key (e.g. your Gemini Developer API Key).
+
 ---
 
 ## 1. Overview — What It Does
